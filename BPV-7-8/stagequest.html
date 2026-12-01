@@ -156,7 +156,9 @@ textarea::placeholder{color:#a8a8a8}
 .rol{background:#fff8ec;border:1px solid #f0dcb6;border-radius:10px;padding:9px 11px}
 .rol b{display:block;font-size:13px;margin-bottom:2px}
 .rol p{font-size:12.5px;color:var(--tekst-mid);line-height:1.45}
-.rol-knop{margin-top:4px}
+.rol-knop{margin-top:10px}
+.stappen{margin:0 0 .8rem 1.3rem;display:grid;gap:4px;font-size:14px;line-height:1.45}
+.stappen li::marker{font-weight:700;color:var(--k,#2F80ED)}
 .rol-knop.gedaan{background:var(--groen-licht);border-color:#8fcfb5;color:var(--groen-diep)}
 .ai-tip{background:#FAEEDA;border-radius:var(--radius-sm);padding:10px 13px;margin:.9rem 0;font-size:13.5px;color:#633806;display:flex;gap:8px}
 .cv-veld{margin-bottom:.8rem}
@@ -489,17 +491,17 @@ const lesstarters = [
   {tekst:"Stel je voor: het is maandag 8:30. Je staat voor het eerst bij je stagebedrijf. De deur gaat open en de receptioniste vraagt: 'Wie ben jij en wat kom je hier doen?'",vraag:"Wat zou jij nu zeggen? Denk 30 seconden na en vertel het aan je buurman of buurvrouw."},
   {tekst:"Tom wil stage lopen bij een ICT-bedrijf. Hij googelt zijn eigen naam — en het eerste resultaat is een foto van hem op een feestje met een fles bier in zijn hand. Het tweede resultaat is een tweet met schuttingtaal. Tom snapt niet waarom hij steeds wordt afgewezen.",vraag:"Wat denk jij dat er misgaat bij Tom? En hoe zou jij het anders doen?"},
   {tekst:"Een werkgever krijgt 40 cv's binnen voor één stageplek. Hij kijkt gemiddeld 30 seconden naar elk cv.",vraag:"Wat moet er in die 30 seconden bij jou opvallen? Bespreek met je buurman of buurvrouw wat jij zou onthouden na 30 seconden."},
-  {tekst:"Yusuf belt een bedrijf om te vragen of er een stageplek is. De telefoon gaat drie keer over. Dan: 'Met ICT Solutions, goedemiddag.' Yusuf zegt niets. Drie seconden stilte. Dan: 'Ehh... hallo? Ik bel voor een... stage ofzo?'",vraag:"Wat gaat er mis? Hoe had Yusuf beter kunnen beginnen? Schrijf samen een betere openingszin."},
+  {tekst:"Yusuf mailt een bedrijf over een stageplek. Afzender: xX_yusuf_gamer_Xx@hotmail.com. Onderwerp: (leeg). Tekst: 'hoi hebben jullie stage?? cv zit erbij groetjes'. De bijlage heet document1.docx.",vraag:"Wat gaat er allemaal mis? Hoe had Yusuf het beter kunnen doen? Schrijf samen een betere mail."},
   {tekst:"Fatima is op sollicitatiegesprek. De interviewer vraagt: 'Wat is jouw grootste zwakte?' Fatima antwoordt: 'Ik heb eigenlijk geen zwaktes. Ik ben gewoon overal goed in.'",vraag:"Wat denk je dat de interviewer nu denkt? Hoe zou jij deze vraag beantwoorden zonder jezelf af te branden maar ook zonder te overdrijven?"},
   {tekst:"Je eerste stagedag. Je collega vraagt je om even snel zijn wachtwoord in te typen in een systeem omdat hij z'n handen vol heeft. 'Kom op, het is gewoon voor het werk!'",vraag:"Wat doe je? En hoe leg je het uit als hij het raar vindt dat je nee zegt?"},
-  {tekst:"Rania heeft haar stage-dossier ingeleverd. De stagecoördinator belt haar: 'Gefeliciteerd, je begint maandag!' Rania: 'Wacht... al?!'",vraag:"Wat voor gevoel geeft het als je weet dat je er klaar voor bent? En wat zou je nóg willen weten voordat je begint?"}
+  {tekst:"Rania heeft haar stage-dossier ingeleverd. De BPV-coördinator laat weten: 'Gefeliciteerd, je begint maandag!' Rania: 'Wacht... al?!'",vraag:"Wat voor gevoel geeft het als je weet dat je er klaar voor bent? En wat zou je nóg willen weten voordat je begint?"}
 ];
 
 const weken = [
 {
   titel:"Week 1 — Wie ben ik als ICT'er?",
   intro:"Voordat je op zoek gaat naar een stageplek, is het belangrijk om te weten wie jij bent als ICT'er. Wat kun je al? Wat wil je leren? En wat voor werk past bij jou? In deze les ontdek je je eigen profiel en richt je je stage-dossier in.",
-  tags:["theorie","simulatie","product"],
+  tags:["theorie","praktijk","product"],
   secties:[
     {type:"dossieruitleg"},
     {type:"theorie",titel:"Wat voor ICT'er ben jij?",icoon:"🖥️",bg:"#E6F1FB",
@@ -516,13 +518,13 @@ const weken = [
        {type:"tekst",label:"Wat wil ik leren tijdens mijn stage?",vraag:"Noem 2 dingen die je tijdens je stage wilt leren of verbeteren. Wees zo concreet mogelijk.",ph:"Tijdens mijn stage wil ik leren hoe..."}
      ]
     },
-    {type:"simulatie",titel:"Simulatie: stel jezelf voor op je eerste werkdag",icoon:"🎤",bg:"#E1F5EE",
-     uitleg:"Je staat voor het eerst bij je stagebedrijf. Je leidinggevende vraagt: 'Vertel eens iets over jezelf.' Je hebt één minuut. Oefen dit met een medestudent.",
-     rollen:[
-       {naam:"Jij (stagiair)",beschrijving:"Stel jezelf voor: naam, opleiding, waarom dit bedrijf, wat je wil leren. Maximaal 1 minuut."},
-       {naam:"Medestudent (collega)",beschrijving:"Luister en geef daarna één tip en één compliment over de presentatie."}
-     ],
-     items:[{type:"tekst",label:"Mijn intro-tekst (schrijf hem eerst uit)",vraag:"Schrijf je introductie uit. Gebruik hem als oefentekst voor het rollenspel.",ph:"Hallo, mijn naam is... Ik doe de opleiding Medewerker ICT op Ter AA Helmond..."}]
+    {type:"praktijk",titel:"Jouw intro voor de eerste werkdag",icoon:"🎤",bg:"#E1F5EE",
+     uitleg:"Op je eerste werkdag vraagt je begeleider: 'Vertel eens iets over jezelf.' Met een goede intro van één minuut maak je meteen een sterke eerste indruk. Je schrijft hem nu en gebruikt hem later in je brief en je sollicitatiegesprek.",
+     stappen:["Schrijf je intro uit: naam, opleiding, wat je al kunt en wat je wil leren.","Lees hem hardop voor aan jezelf en kijk of hij binnen 1 minuut past.","Controleer je intro met de checklist hieronder en verbeter hem."],
+     items:[
+       {type:"tekst",label:"Mijn intro-tekst",vraag:"Schrijf je introductie uit (maximaal 1 minuut voorlezen).",ph:"Hallo, mijn naam is... Ik doe de opleiding Medewerker ICT op Ter AA Helmond..."},
+       {type:"checklist",label:"Check je intro",items:["Mijn naam en opleiding staan erin","Ik noem iets wat ik al goed kan","Ik noem wat ik wil leren tijdens mijn stage","Hij is in 1 minuut voor te lezen","Hij klinkt als mij, niet als een tekst van internet"]}
+     ]
     }
   ],
   dossier:"Zelfreflectie + 'dit wil ik in mijn stage'-statement + intro-tekst",
@@ -531,7 +533,7 @@ const weken = [
 {
   titel:"Week 2 — De ICT-arbeidsmarkt in beeld",
   intro:"Waar kun je als Medewerker ICT niveau 2 stage lopen? Er zijn meer mogelijkheden dan je denkt. In deze les breng je de arbeidsmarkt in kaart en stel je een longlist samen van plekken waar jij zou willen werken.",
-  tags:["theorie","simulatie","product"],
+  tags:["theorie","praktijk","product"],
   secties:[
     {type:"theorie",titel:"Wat voor bedrijven passen bij jou?",icoon:"🏢",bg:"#E1F5EE",
      uitleg:"Als Medewerker ICT niveau 2 kun je stage lopen bij heel verschillende organisaties: een lokaal reparatiebedrijf, een gemeente, een ziekenhuis, een school of een groot IT-bedrijf. Elke omgeving vraagt andere vaardigheden.",
@@ -547,22 +549,19 @@ const weken = [
        {type:"tekst",label:"Mijn netwerk",vraag:"Ken jij iemand (familie, buur, vriend) die werkt in de ICT of bij een bedrijf dat computers gebruikt? Schrijf namen op — dit zijn potentiële contacten!",ph:"Mijn oom werkt bij... en zou me misschien kunnen helpen met..."}
      ]
     },
-    {type:"simulatie",titel:"Simulatie: speed-date met een bedrijf",icoon:"⚡",bg:"#FAEEDA",
-     uitleg:"Je staat op een stagemarkt. Je hebt precies 2 minuten bij elk bedrijf. Oefen in tweetallen — wissel na elke ronde van rol.",
-     rollen:[
-       {naam:"Jij (student)",beschrijving:"Stel jezelf voor, leg uit welke opleiding je doet en vraag of er stagemogelijkheden zijn. Wees enthousiast!"},
-       {naam:"Medestudent (bedrijf)",beschrijving:"Kies een bedrijfstype uit de checklist en speel die rol. Stel 1-2 kritische vragen aan de student."}
-     ],
-     items:[{type:"tekst",label:"Reflectie na de speed-date",vraag:"Hoe ging het? Wat vond je makkelijk, wat was lastig? Wat doe je anders een volgende keer?",ph:"Ik vond het makkelijk om... maar ik merkte dat..."}]
+    {type:"praktijk",titel:"Bedrijvenonderzoek: jouw top 3",icoon:"🕵️",bg:"#FAEEDA",
+     uitleg:"Een lijst met namen is nog geen keuze. Zoek uit wat de bedrijven van je longlist echt doen, zodat je straks weet waar je wil solliciteren en wat je in je brief kunt schrijven.",
+     stappen:["Kies de 3 bedrijven van je longlist die jou het meest aanspreken.","Bekijk per bedrijf de website (en eventueel LinkedIn): wat doet het bedrijf, voor wie werken ze?","Bedenk per bedrijf wat jij daar als stagiair zou kunnen doen.","Zet je top 3 op volgorde en schrijf op waarom nummer 1 bovenaan staat."],
+     items:[{type:"tekst",label:"Mijn top 3 stagebedrijven",vraag:"Schrijf per bedrijf: naam, wat het bedrijf doet, wat jij er zou kunnen doen en een e-mailadres of contactpersoon (als je die kunt vinden).",ph:"1. [Bedrijf] — doet... — ik zou daar... — contact: ...\n2. ...\n3. ...\n\nNummer 1 staat bovenaan omdat..."}]
     }
   ],
-  dossier:"Longlist van minimaal 5 mogelijke stagebedrijven met motivatie",
+  dossier:"Longlist van minimaal 5 mogelijke stagebedrijven met motivatie + jouw top 3",
   docentnoot:"Nodig de stagecoördinator kort uit om te vertellen over bedrijven waarmee de school al contact heeft. Dit geeft studenten een voorsprong. Zorg dat de SBB-website bereikbaar is op de computers in de klas."
 },
 {
   titel:"Week 3 — Jezelf presenteren als ICT'er",
-  intro:"Een werkgever googelt jou voordat hij je uitnodigt voor een gesprek. Wat ziet hij? In deze les maak je een compleet cv, controleer je je online aanwezigheid en maak je een LinkedIn-profiel aan. Daarna solliciteer je echt: je stuurt je cv en een sollicitatiebrief naar Paul ICT BV. Het sollicitatiegesprek met Paul ICT BV volgt in level 5.",
-  tags:["theorie","simulatie","product"],
+  intro:"Een werkgever googelt jou voordat hij je uitnodigt voor een gesprek. Wat ziet hij? In deze les maak je een compleet cv, controleer je je online aanwezigheid en maak je een LinkedIn-profiel aan. Aan het einde heb je een cv als PDF klaar: dat stuur je in level 4 samen met je brief naar Paul ICT BV.",
+  tags:["theorie","praktijk","product"],
   secties:[
     {type:"cv"},
     {type:"theorie",titel:"LinkedIn en je digitale voetafdruk",icoon:"💼",bg:"#E6F1FB",
@@ -573,74 +572,61 @@ const weken = [
        {type:"checklist",label:"Digitale voetafdruk — controleer dit",items:["Ik heb mezelf gegoogeld en ben tevreden met wat ik zie","Mijn Instagram/TikTok is privé of bevat niets wat werkgevers afschrikt","Geen openbare berichten met schuttingtaal of problemen","Mijn profielfoto op sociale media ziet er netjes uit"]}
      ]
     },
-    {type:"simulatie",titel:"Simulatie: solliciteren bij Paul ICT BV",icoon:"🏢",bg:"#FAEEDA",
-     uitleg:"<b>De casus:</b> je docent werkt in dit rollenspel bij het ICT-bedrijf <b>Paul ICT BV</b>. Paul ICT BV zoekt een stagiair Medewerker ICT. Jij solliciteert: je stuurt je <b>cv en sollicitatiebrief</b> naar je docent. In level 5 voer je het sollicitatiegesprek met Paul ICT BV.",
-     rollen:[
-       {naam:"Student (sollicitant)",beschrijving:"1. Maak je cv af en sla het op als PDF.<br>2. Schrijf je sollicitatiebrief aan Paul ICT BV (missie hierboven) en sla die ook op als PDF.<br>3. Mail beide bestanden naar je docent, met een nette e-mail erbij."},
-       {naam:"Docent (Paul ICT BV)",beschrijving:"Leest het cv en de brief zoals een echte werkgever: zou ik deze student uitnodigen? Reageert namens Paul ICT BV en nodigt de student uit voor het sollicitatiegesprek in level 5."}
-     ],
+    {type:"praktijk",titel:"Maak je cv af",icoon:"📄",bg:"#FAEEDA",
+     uitleg:"Je hebt de onderdelen van je cv ingevuld. Nu maak je er een net document van. Dit cv stuur je in level 4 naar <b>Paul ICT BV</b>, samen met je sollicitatiebrief.",
+     stappen:["Kopieer je cv-gegevens (knop bij 'Bouw je cv') en maak er in Word, Canva of met een AI-tool een net cv van.","Lees alles nog één keer na op spelfouten.","Sla je cv op als PDF met een duidelijke naam, bijvoorbeeld: CV Sanne de Vries.pdf","Doe de 30-secondentest: kijk 30 seconden naar je cv. Zie je meteen wie je bent en wat je kunt?"],
      items:[
-       {type:"checklist",label:"Mijn sollicitatie bij Paul ICT BV",items:["Mijn cv is af en opgeslagen als PDF","Mijn sollicitatiebrief is af en opgeslagen als PDF","Ik heb cv en brief gemaild naar mijn docent (Paul ICT BV)","Mijn e-mail heeft een duidelijk onderwerp, een aanhef en een afsluiting"]},
-       {type:"tekst",label:"Reactie van Paul ICT BV op je cv en brief",vraag:"Schrijf op welke reactie je van Paul ICT BV (je docent) hebt gekregen op je cv en je brief. Wat ga je aanpassen?",ph:"Over mijn cv hoorde ik... Over mijn brief hoorde ik... Ik ga aanpassen..."}
+       {type:"checklist",label:"Cv-check",items:["Mijn contactgegevens kloppen (e-mail, telefoon, woonplaats)","Mijn e-mailadres is netjes (geen bijnaam of gamertag)","Er staan geen spelfouten in","Mijn cv past op één A4","Opleiding en ICT-vaardigheden zijn goed te vinden","Opgeslagen als PDF met een duidelijke bestandsnaam"]}
      ]
-    },
+    }
+  ],
+  dossier:"Compleet cv als PDF + LinkedIn-profiel aangemaakt",
+  docentnoot:"Laat studenten hun cv definitief maken in Word of een cv-tool (Canva, CVmaker.nl). Wijs op het gevaar van te opvallend design — een simpel, leesbaar cv wordt beter gelezen door ATS-systemen. Het cv-blok geeft alle basisinformatie; daarna kunnen ze dit in een AI-tool plakken voor nette opmaak. Het cv als PDF hebben ze in les 4 nodig voor de sollicitatie bij Paul ICT BV."
+},
+{
+  titel:"Week 4 — Solliciteren bij Paul ICT BV",
+  intro:"Je cv is klaar. Nu ga je solliciteren. <b>Paul ICT BV</b> zoekt een stagiair Medewerker ICT. Je docent werkt in deze casus bij Paul ICT BV. In deze les schrijf je een sollicitatiebrief en een sollicitatiemail en stuur je alles naar Paul ICT BV.",
+  tags:["theorie","praktijk","product"],
+  secties:[
     {type:"theorie",titel:"Sollicitatiebrief aan Paul ICT BV",icoon:"📨",bg:"#E1F5EE",
-     uitleg:"Bij je cv hoort een sollicitatiebrief. In de brief vertel je waarom jij bij <b>Paul ICT BV</b> stage wil lopen en waarom het bedrijf jou moet uitnodigen. Houd hem kort: maximaal één A4. Stuur hem samen met je cv naar je docent, die in deze casus bij Paul ICT BV werkt.",
+     uitleg:"Bij je cv hoort een sollicitatiebrief. In de brief vertel je waarom jij bij <b>Paul ICT BV</b> stage wil lopen en waarom het bedrijf jou moet uitnodigen. Houd hem kort: maximaal één A4. Gebruik gerust stukjes uit je intro-tekst (level 1) en je top 3 (level 2).",
      items:[
        {type:"tekst",label:"Mijn sollicitatiebrief",vraag:"Schrijf je sollicitatiebrief aan Paul ICT BV.\nZet erin:\n– Je gegevens, de datum en het onderwerp\n– Aanhef\n– Wie je bent en welke opleiding je doet\n– Waarom je bij Paul ICT BV stage wil lopen\n– Wat jij het bedrijf te bieden hebt\n– Afsluiting: je vraagt om een gesprek\n– Groet en je naam",ph:"[Jouw naam, adres, e-mail, telefoon]\n[Plaats, datum]\n\nPaul ICT BV\nT.a.v. [naam van je docent]\n\nOnderwerp: Sollicitatie stageplaats Medewerker ICT\n\nGeachte heer/mevrouw [naam],\n\nMijn naam is ... en ik volg de opleiding Medewerker ICT (niveau 2) op Ter AA Helmond. Ik zoek een stageplaats en ik zou graag bij Paul ICT BV aan de slag gaan, omdat...\n\nIk ben goed in... Op school heb ik geleerd...\n\nGraag vertel ik u in een gesprek meer over mezelf.\n\nMet vriendelijke groet,\n[naam]"}
      ]
-    }
-  ],
-  dossier:"Compleet cv + sollicitatiebrief aan Paul ICT BV + LinkedIn-profiel aangemaakt",
-  docentnoot:"Laat studenten hun cv definitief maken in Word of een cv-tool (Canva, CVmaker.nl). Wijs op het gevaar van te opvallend design — een simpel, leesbaar cv wordt beter gelezen door ATS-systemen. Het cv-blok geeft alle basisinformatie; daarna kunnen ze dit in een AI-tool plakken voor nette opmaak. Rollenspel: jij bent werkgever bij Paul ICT BV. Studenten mailen jou hun cv en sollicitatiebrief (PDF); lees ze als echte werkgever, geef een korte reactie en nodig ze uit voor het sollicitatiegesprek in les 5. Spreek vooraf af naar welk e-mailadres ze sturen."
-},
-{
-  titel:"Week 4 — Professioneel contact leggen",
-  intro:"Je hebt je longlist, je cv en je LinkedIn. Nu is het tijd om contact te leggen met bedrijven — via e-mail, telefoon of LinkedIn. In deze les leer je hoe je dat professioneel aanpakt.",
-  tags:["theorie","simulatie","product"],
-  secties:[
-    {type:"theorie",titel:"Een goede sollicitatiemail schrijven",icoon:"✉️",bg:"#E1F5EE",
-     uitleg:"Een sollicitatiemail is je eerste indruk. Hij moet kort, duidelijk en foutloos zijn. Noem: wie je bent, welke opleiding je doet, waarom je bij dit bedrijf wil stage lopen, en wat je vraagt.",
+    },
+    {type:"theorie",titel:"De sollicitatiemail",icoon:"✉️",bg:"#E6F1FB",
+     uitleg:"Je cv en brief stuur je als bijlage mee met een korte e-mail. De mail is je eerste indruk: kort, duidelijk en foutloos. De brief zelf zet je niet in de mail, die zit in de bijlage.",
      items:[
-       {type:"tekst",label:"Mijn sollicitatiemail (concept)",vraag:"Schrijf een sollicitatiemail voor één bedrijf van je longlist.\nFormat:\n– Onderwerp: Stage-aanvraag Medewerker ICT – [jouw naam]\n– Aanhef, introductie, motivatie, afsluiting, handtekening",ph:"Onderwerp: Stage-aanvraag Medewerker ICT – [naam]\n\nGeachte heer/mevrouw [naam],\n\nMijn naam is ... en ik volg de opleiding Medewerker ICT (niveau 2) op Ter AA Helmond. Per [datum] ben ik op zoek naar een stageplaats voor [aantal] weken.\n\nIk ben geïnteresseerd in uw bedrijf omdat...\n\nZou ik een kennismakingsgesprek kunnen inplannen?\n\nMet vriendelijke groet,\n[naam]"}
+       {type:"tekst",label:"Mijn sollicitatiemail aan Paul ICT BV",vraag:"Schrijf de e-mail waarmee je je cv en brief naar Paul ICT BV stuurt.\nZet erin:\n– Onderwerp: Sollicitatie stageplaats Medewerker ICT – [jouw naam]\n– Aanhef\n– In 2-3 zinnen: wie je bent en waarvoor je mailt\n– Dat je cv en brief in de bijlage zitten\n– Groet, je naam en je telefoonnummer",ph:"Onderwerp: Sollicitatie stageplaats Medewerker ICT – [naam]\n\nGeachte heer/mevrouw [naam],\n\nMijn naam is ... en ik volg de opleiding Medewerker ICT (niveau 2) op Ter AA Helmond. Graag solliciteer ik naar een stageplaats bij Paul ICT BV.\n\nIn de bijlage vindt u mijn cv en mijn sollicitatiebrief. Ik hoor graag of ik op gesprek mag komen.\n\nMet vriendelijke groet,\n[naam]\n[telefoonnummer]"}
      ]
     },
-    {type:"theorie",titel:"Een belscript voorbereiden",icoon:"📞",bg:"#E6F1FB",
-     uitleg:"Bellen is voor veel jongeren spannend. Een belscript helpt. Het is geen tekst die je voorleest — het zijn geheugensteuntjes zodat je niets vergeet als je zenuwachtig bent.",
+    {type:"praktijk",titel:"Versturen naar Paul ICT BV",icoon:"🏢",bg:"#FAEEDA",
+     uitleg:"Nu wordt het echt: je stuurt je sollicitatie naar Paul ICT BV. Je docent leest je cv en brief zoals een echte werkgever en laat weten of je wordt uitgenodigd voor het sollicitatiegesprek in level 5.",
+     stappen:["Sla je sollicitatiebrief op als PDF, bijvoorbeeld: Sollicitatiebrief Sanne de Vries.pdf","Maak een nieuwe e-mail aan je docent (Paul ICT BV) en plak je sollicitatiemail erin.","Voeg je cv en je brief toe als bijlage.","Controleer alles nog één keer en klik op Versturen.","Lees de reactie van Paul ICT BV en schrijf hieronder op wat je gaat aanpassen."],
      items:[
-       {type:"tekst",label:"Mijn belscript",vraag:"Schrijf een belscript met:\n1. Opening (wie ben jij, waar bel je vandaan)\n2. Doel van je telefoontje\n3. Vraag die je wil stellen\n4. Afsluiting (bedank, vraag om naam van contactpersoon)",ph:"1. 'Goedemiddag, u spreekt met [naam], ik bel vanuit Ter AA Helmond...'\n2. 'Ik bel omdat ik op zoek ben naar een stageplaats voor de opleiding Medewerker ICT...'\n3. 'Biedt u stageplekken aan voor niveau 2 ICT-studenten?'\n4. 'Hartelijk dank, mag ik uw naam noteren voor mijn dossier?'"}
+       {type:"checklist",label:"Klaar om te versturen?",items:["Mijn brief is opgeslagen als PDF","Mijn cv (PDF) zit als bijlage bij de mail","Mijn brief (PDF) zit als bijlage bij de mail","Mijn mail heeft een duidelijk onderwerp, een aanhef en een afsluiting","Ik heb de mail verstuurd naar mijn docent (Paul ICT BV)"]},
+       {type:"tekst",label:"Reactie van Paul ICT BV",vraag:"Welke reactie kreeg je van Paul ICT BV (je docent) op je cv, brief en mail? Wat ga je aanpassen?",ph:"Over mijn cv hoorde ik... Over mijn brief... Over mijn mail... Ik ga aanpassen..."}
      ]
-    },
-    {type:"simulatie",titel:"Simulatie: telefoongesprek oefenen",icoon:"📱",bg:"#FAEEDA",
-     uitleg:"Oefen het telefoongesprek rug aan rug — zodat je elkaar niet kunt zien, net als echt bellen. Wissel na elke ronde van rol.",
-     rollen:[
-       {naam:"Beller (student)",beschrijving:"Gebruik je belscript. Probeer natuurlijk te klinken, niet voorlezen. Reageer ook als de ander iets onverwachts zegt."},
-       {naam:"Receptionist/leidinggevende",beschrijving:"Beantwoord de telefoon. Stel één moeilijke vraag of zeg: 'De verantwoordelijke is er niet, belt u morgen terug.'"}
-     ],
-     items:[{type:"tekst",label:"Hoe ging het telefoongesprek?",vraag:"Beschrijf hoe het oefengesprek ging. Wat zei je goed? Wat wil je verbeteren voor het echte gesprek?",ph:"Het ging goed toen ik... Ik merk dat ik nog moet oefenen met..."}]
     }
   ],
-  dossier:"Sollicitatiemail + belscript als voorbereiding op echt contact",
-  docentnoot:"Laat studenten in het tweede deel van de les daadwerkelijk bellen naar een bedrijf van hun longlist. Loop rond en coach studenten die aarzelen. Vier het wanneer iemand echt belt — dat is een grote stap!"
+  dossier:"Sollicitatiebrief + sollicitatiemail, verstuurd naar Paul ICT BV",
+  docentnoot:"Jij bent in deze casus werkgever bij Paul ICT BV. Spreek vooraf af naar welk e-mailadres studenten hun sollicitatie sturen. Lees cv, brief en mail als echte werkgever, geef een korte reactie en nodig de student uit voor het sollicitatiegesprek in les 5."
 },
 {
   titel:"Week 5 — Het sollicitatiegesprek",
   intro:"Paul ICT BV heeft je cv en brief gelezen en nodigt je uit voor een gesprek — gefeliciteerd! Nu moet je je goed voorbereiden. In deze les leer je wat een ICT-bedrijf wil weten en hoe je lastige vragen aanpakt. Daarna voer je het sollicitatiegesprek met Paul ICT BV: je docent is de werkgever.",
-  tags:["theorie","simulatie","product"],
+  tags:["theorie","praktijk","product"],
   secties:[
     {type:"theorie",titel:"Wat wil een ICT-bedrijf weten?",icoon:"❓",bg:"#E1F5EE",
-     uitleg:"Een werkgever wil weten of jij bij het bedrijf past, of je gemotiveerd bent en of je betrouwbaar bent. Ze stellen vaak dezelfde vragen — die kun je voorbereiden. Bereid je antwoorden voor op je gesprek bij <b>Paul ICT BV</b>: kijk nog eens naar je cv en je brief uit level 3.",
+     uitleg:"Een werkgever wil weten of jij bij het bedrijf past, of je gemotiveerd bent en of je betrouwbaar bent. Ze stellen vaak dezelfde vragen — die kun je voorbereiden. Bereid je antwoorden voor op je gesprek bij <b>Paul ICT BV</b>: kijk nog eens naar je cv en je brief.",
      items:[
        {type:"tekst",label:"Mijn voorbereide antwoorden",vraag:"Bereid antwoorden voor op deze vragen:\n1. 'Vertel eens iets over jezelf?'\n2. 'Waarom wil je stage lopen bij ons bedrijf?'\n3. 'Wat zijn jouw zwakke punten?'\n4. 'Waar zie jij jezelf over 5 jaar?'\n5. 'Heb jij nog vragen voor ons?'",ph:"1. Ik ben [naam], ik doe Medewerker ICT op Ter AA Helmond...\n2. Ik heb gekozen voor uw bedrijf omdat...\n3. Ik ben soms perfectionistisch, maar ik leer om...\n4. Over 5 jaar wil ik...\n5. Ja, ik heb een vraag over..."},
        {type:"tekst",label:"Mijn vragen voor het bedrijf",vraag:"Bedenk minimaal 3 goede vragen die jij stelt aan het bedrijf. Dit laat zien dat je geïnteresseerd bent en nagedacht hebt.",ph:"1. Wat zijn de meest voorkomende werkzaamheden voor een stagiair?\n2. Hoe wordt de begeleiding geregeld?\n3. ..."}
      ]
     },
-    {type:"simulatie",titel:"Simulatie: sollicitatiegesprek bij Paul ICT BV",icoon:"🏢",bg:"#FAEEDA",
-     uitleg:"<b>De casus:</b> je hebt in level 3 je cv en sollicitatiebrief naar <b>Paul ICT BV</b> gestuurd. Nu ben je uitgenodigd. Je docent werkt in dit rollenspel bij Paul ICT BV en voert het sollicitatiegesprek met jou. Na het gesprek loop je samen het feedbackformulier door.",
-     rollen:[
-       {naam:"Student (kandidaat)",beschrijving:"Doe alsof dit je echte gesprek is. Neem je cv, brief en voorbereide antwoorden mee. Professionele houding, oogcontact, laat de interviewer uitpraten en stel zelf ook vragen."},
-       {naam:"Docent (Paul ICT BV)",beschrijving:"Voert het gesprek namens Paul ICT BV. Stelt vragen over het cv en de brief, vragen uit de lijst en één verrassende vraag. Vriendelijk maar kritisch. Geeft daarna feedback met het formulier hieronder."}
-     ],
+    {type:"praktijk",titel:"Sollicitatiegesprek bij Paul ICT BV",icoon:"🏢",bg:"#FAEEDA",
+     uitleg:"Je hebt in level 4 je cv en sollicitatiebrief naar <b>Paul ICT BV</b> gestuurd en je bent uitgenodigd. Je docent werkt in deze casus bij Paul ICT BV en voert het sollicitatiegesprek met jou, net als een echte werkgever. Na het gesprek loop je samen het feedbackformulier door.",
+     stappen:["Lees je cv en je brief nog eens door: de werkgever stelt daar vragen over.","Neem je voorbereide antwoorden en je eigen vragen mee (missie hierboven).","Voer het gesprek: professionele houding, oogcontact, laat de werkgever uitpraten en stel zelf ook vragen.","Loop na het gesprek samen met je docent het feedbackformulier door en schrijf je reflectie."],
      items:[
        {type:"checklist",label:"Feedback van Paul ICT BV op je gesprek",items:["Houding en presentatie: zat de kandidaat rechtop en zag hij/zij er verzorgd uit?","Introductie: was de voorstelronde duidelijk en zelfverzekerd?","Motivatie: kon de kandidaat goed uitleggen waarom dit bedrijf?","Technische kennis: liet de kandidaat ICT-kennis zien?","Omgaan met lastige vragen: bleef de kandidaat kalm?","Eigen vragen: stelde de kandidaat goede vragen aan het bedrijf?","Afsluiting: sloot de kandidaat het gesprek netjes af?"]},
        {type:"tekst",label:"Mijn reflectie na het gesprek",vraag:"Wat ging goed in jouw sollicitatiegesprek? Wat wil je verbeteren voor het echte gesprek?",ph:"Ik was trots op... Ik wil nog werken aan..."}
@@ -648,18 +634,18 @@ const weken = [
     }
   ],
   dossier:"Voorbereide antwoorden + vragenlijst voor het bedrijf + feedbackverslag",
-  docentnoot:"Rollenspel: jij bent werkgever bij Paul ICT BV en voert met elke student het sollicitatiegesprek (± 10 min), op basis van het cv en de brief die ze in les 3 hebben gestuurd. Loop na afloop samen het feedbackformulier door. Laat de andere studenten in de tussentijd hun antwoorden voorbereiden of de minigame spelen."
+  docentnoot:"Jij bent werkgever bij Paul ICT BV en voert met elke student het sollicitatiegesprek (± 10 min), op basis van het cv en de brief die ze in les 4 hebben gestuurd. Loop na afloop samen het feedbackformulier door. Laat de andere studenten in de tussentijd hun antwoorden voorbereiden of de minigame spelen."
 },
 {
   titel:"Week 6 — Klaar voor de start",
-  intro:"Je hebt je cv, je longlist, je belscript en je sollicitatievaardigheden. Nu wordt het echt: in deze les spreken we ook met de stagecoördinator en zet je de eerste echte stappen richting jouw stageplek.",
-  tags:["theorie","simulatie","product"],
+  intro:"Je hebt geoefend bij Paul ICT BV: cv, brief, mail en gesprek. Nu wordt het echt. In deze les spreek je met de BPV-coördinator over jouw echte stagebedrijf. Daarna pas je je cv, brief en mail aan voor dat bedrijf.",
+  tags:["theorie","praktijk","product"],
   secties:[
     {type:"theorie",titel:"Rechten en plichten als stagiair",icoon:"📋",bg:"#E1F5EE",
      uitleg:"Voordat je begint aan je stage, is het belangrijk dat je weet wat er van jou verwacht wordt — en wat jij mag verwachten van het bedrijf.",
      items:[
        {type:"checklist",label:"Dit staat in jouw stageovereenkomst",items:["Naam van het bedrijf en jouw begeleider","Startdatum en einddatum van de stage","Aantal uren per week","Welke werkzaamheden je gaat doen","Hoe jij beoordeeld wordt","Of je een stagevergoeding krijgt","Hoe je klachten kunt melden"]},
-       {type:"tekst",label:"Mijn vragen over de stageovereenkomst",vraag:"Heb je vragen over wat er in een stageovereenkomst staat? Schrijf ze hier op zodat je ze kunt stellen aan de stagecoördinator.",ph:"Ik wil weten wat er gebeurt als ik ziek ben tijdens mijn stage...\nIk vraag me af of ik recht heb op..."}
+       {type:"tekst",label:"Mijn vragen over de stageovereenkomst",vraag:"Heb je vragen over wat er in een stageovereenkomst staat? Schrijf ze hier op zodat je ze kunt stellen aan de BPV-coördinator.",ph:"Ik wil weten wat er gebeurt als ik ziek ben tijdens mijn stage...\nIk vraag me af of ik recht heb op..."}
      ]
     },
     {type:"theorie",titel:"ICT-specifiek: gedrag op de werkvloer",icoon:"🔐",bg:"#E6F1FB",
@@ -668,33 +654,30 @@ const weken = [
        {type:"checklist",label:"Gouden regels voor ICT-stagiairs",items:["Ik deel nooit wachtwoorden, ook niet met collega's","Ik open geen verdachte e-mails of links op bedrijfsapparatuur","Ik gebruik bedrijfsapparatuur alleen voor werk","Ik vertel niets over bedrijfsinformatie buiten het werk","Ik maak geen foto's van schermen of vertrouwelijke documenten","Ik vraag toestemming als ik iets wil installeren op een systeem"]}
      ]
     },
-    {type:"simulatie",titel:"Gesprek met de stagecoördinator",icoon:"🤝",bg:"#FAEEDA",
-     uitleg:"De stagecoördinator schuift aan in deze les. Hij of zij heeft informatie over beschikbare stageplekken en bedrijven waarmee de school al contact heeft. Bereid dit gesprek goed voor!",
-     rollen:[
-       {naam:"Jouw voorbereiding",beschrijving:"Neem je longlist mee. Bedenk 2-3 vragen. Wat wil je weten? Zijn er plekken bij bedrijven die bij jou passen?"},
-       {naam:"Stagecoördinator",beschrijving:"Bespreekt beschikbare plekken, school-contacten en geeft advies op basis van jouw profiel."}
-     ],
+    {type:"praktijk",titel:"Gesprek met de BPV-coördinator",icoon:"🤝",bg:"#FAEEDA",
+     uitleg:"De BPV-coördinator weet welke stageplekken er zijn en met welke bedrijven de school al samenwerkt. In dit gesprek bespreek je bij welk bedrijf jij gaat solliciteren.",
+     stappen:["Neem je longlist en je top 3 (level 2) mee.","Neem ook de feedback van Paul ICT BV mee (level 4 en 5): waar ben je al goed in, wat moet beter?","Schrijf vooraf 2-3 vragen op.","Noteer na het gesprek wat jullie hebben afgesproken."],
      items:[
-       {type:"tekst",label:"Mijn vragen voor de stagecoördinator",vraag:"Schrijf je vragen op voordat de coördinator aanschuift.",ph:"1. Zijn er al bedrijven in Helmond die een ICT-stagiair zoeken?\n2. Wat moet ik doen als een bedrijf niet erkend is?\n3. ..."},
-       {type:"tekst",label:"Gespreksverslag — afspraken en vervolgstap",vraag:"Noteer wat je hebt afgesproken met de stagecoördinator. Welke bedrijven bekijk je verder? Wat is jouw volgende stap?",ph:"We hebben besproken dat... Ik ga als volgende stap... De coördinator adviseerde mij om..."}
+       {type:"tekst",label:"Mijn vragen voor de BPV-coördinator",vraag:"Schrijf je vragen op voordat je het gesprek hebt.",ph:"1. Zijn er al bedrijven in Helmond die een ICT-stagiair zoeken?\n2. Wat moet ik doen als een bedrijf niet erkend is?\n3. ..."},
+       {type:"tekst",label:"Gespreksverslag — afspraken en vervolgstap",vraag:"Noteer wat je hebt afgesproken met de BPV-coördinator. Bij welk bedrijf ga je solliciteren? Wat is jouw volgende stap?",ph:"We hebben besproken dat... Ik ga solliciteren bij... De coördinator adviseerde mij om..."}
      ]
     },
-    {type:"simulatie",titel:"Simulatie: eerste werkdag",icoon:"🚪",bg:"#E1F5EE",
-     uitleg:"Hoe stel je je voor op je eerste werkdag? Oefen dit scenario: je arriveert bij het stagebedrijf, de receptioniste verwelkomt je en brengt je naar je begeleider.",
-     rollen:[
-       {naam:"Stagiair (jij)",beschrijving:"Loop de eerste werkdag door: aankomst, voorstellen, omgaan met een situatie die je niet kent."},
-       {naam:"Medestudent (begeleider/collega)",beschrijving:"Stel twee vragen die een nieuwe stagiair kan verwachten op dag één."}
-     ],
-     items:[]
+    {type:"praktijk",titel:"Aanpassen voor je echte stagebedrijf",icoon:"🎯",bg:"#E1F5EE",
+     uitleg:"Je cv, brief en mail voor Paul ICT BV zijn de basis. Nu maak je ze geschikt voor het echte stagebedrijf dat je met de BPV-coördinator hebt besproken. Gebruik ook de feedback van Paul ICT BV.",
+     stappen:["Verwerk de feedback van Paul ICT BV in je cv.","Pas je brief aan: bedrijfsnaam, contactpersoon, adres en waarom je juist bij dít bedrijf stage wil lopen.","Pas je sollicitatiemail aan voor dit bedrijf.","Laat je docent of de BPV-coördinator alles controleren.","Verstuur je sollicitatie naar het echte stagebedrijf."],
+     items:[
+       {type:"tekst",label:"Wat pas ik aan voor mijn stagebedrijf?",vraag:"Bij welk bedrijf solliciteer je? Wat heb je aangepast in je cv, brief en mail ten opzichte van de versie voor Paul ICT BV, en waarom?",ph:"Ik solliciteer bij... In mijn cv heb ik... In mijn brief schrijf ik nu dat ik bij dit bedrijf wil omdat... In mijn mail..."},
+       {type:"checklist",label:"Klaar om echt te versturen?",items:["De feedback van Paul ICT BV zit erin verwerkt","De naam van het bedrijf en de contactpersoon kloppen overal","Er staat nergens meer 'Paul ICT BV'","Mijn motivatie past bij dit bedrijf","Mijn docent of de BPV-coördinator heeft het gecontroleerd","Ik heb mijn sollicitatie verstuurd"]}
+     ]
     }
   ],
-  dossier:"Persoonlijk stagepact + leerdoelen voor de BPV + gespreksverslag stagecoördinator",
-  docentnoot:"Plan het gesprek met de stagecoördinator in het tweede uur. Laat studenten het eerste uur hun documenten op orde brengen en vragen voorbereiden. Vanaf nu zijn studenten officieel bezig met solliciteren — benoem dit als een mijlpaal!"
+  dossier:"Gespreksverslag BPV-coördinator + cv, brief en mail aangepast voor je echte stagebedrijf",
+  docentnoot:"Plan het gesprek met de BPV-coördinator in het eerste uur. Laat studenten daarna hun cv, brief en mail aanpassen voor het besproken stagebedrijf en controleer dit voordat ze versturen. Vanaf nu zijn studenten officieel bezig met solliciteren — benoem dit als een mijlpaal!"
 },
 {
   titel:"Week 7 — Afsluiting & overdracht",
-  intro:"Dit is de laatste les van de voorbereiding. Je rondt je stage-dossier af, kijkt terug op alles wat je geleerd hebt en simuleert je introductiegesprek bij het stagebedrijf. Daarna ga je het echt doen!",
-  tags:["theorie","simulatie","product"],
+  intro:"Dit is de laatste les van de voorbereiding. Je rondt je stage-dossier af, maakt je klaar voor je eerste werkdag en kijkt terug op alles wat je geleerd hebt. Daarna ga je het echt doen!",
+  tags:["theorie","praktijk","product"],
   secties:[
     {type:"theorie",titel:"Do's en don'ts op de ICT-werkvloer",icoon:"✅",bg:"#E1F5EE",
      uitleg:"Ervaringen van oud-stagiairs leren ons: het zijn vaak kleine dingen die het verschil maken tussen een goede en een moeizame stage.",
@@ -705,17 +688,15 @@ const weken = [
     {type:"theorie",titel:"Mijn stage-dossier — compleetheid check",icoon:"📁",bg:"#E6F1FB",
      uitleg:"Jouw stage-dossier bevat alle producten die je de afgelopen 7 weken hebt gemaakt. Controleer of alles erin zit voordat je het inlevert.",
      items:[
-       {type:"checklist",label:"Stage-dossier checklist",items:["Week 1: Zelfreflectie + 'dit wil ik in mijn stage'-statement","Week 1: Intro-tekst voor de eerste werkdag","Week 2: Longlist van minimaal 5 stagebedrijven","Week 3: CV (definitieve versie)","Week 3: Sollicitatiebrief aan Paul ICT BV","Week 3: LinkedIn-profiel aangemaakt/bijgewerkt","Week 4: Sollicitatiemail","Week 4: Belscript","Week 5: Voorbereide antwoorden op vragen + eigen vragen","Week 5: Feedbackverslag sollicitatiegesprek","Week 6: Stagepact met leerdoelen","Week 6: Gespreksverslag stagecoördinator"]}
+       {type:"checklist",label:"Stage-dossier checklist",items:["Week 1: Zelfreflectie + intro-tekst","Week 2: Longlist van minimaal 5 stagebedrijven + top 3","Week 3: Cv als PDF","Week 3: LinkedIn-profiel aangemaakt/bijgewerkt","Week 4: Sollicitatiebrief en -mail aan Paul ICT BV","Week 5: Voorbereide antwoorden + eigen vragen","Week 5: Feedbackverslag sollicitatiegesprek Paul ICT BV","Week 6: Gespreksverslag BPV-coördinator","Week 6: Cv, brief en mail aangepast voor je echte stagebedrijf"]}
      ]
     },
-    {type:"simulatie",titel:"Simulatie: introductiegesprek bij het stagebedrijf",icoon:"🎯",bg:"#FAEEDA",
-     uitleg:"Simuleer het introductiegesprek dat je bij je toekomstige stagebedrijf zult hebben. Dit is een informeel gesprek — ze willen jou leren kennen en de verwachtingen afstemmen.",
-     rollen:[
-       {naam:"Stagiair (jij)",beschrijving:"Presenteer jezelf en je leerdoelen. Stel je vragen. Gebruik alles wat je de afgelopen weken hebt geoefend."},
-       {naam:"Stagebegeleider",beschrijving:"Vertel iets over het bedrijf en stel vragen over verwachtingen, werktijden en leerdoelen van de student."}
-     ],
+    {type:"praktijk",titel:"Klaar voor je eerste werkdag",icoon:"🚀",bg:"#FAEEDA",
+     uitleg:"Je eerste werkdag komt eraan. Met een goede voorbereiding begin je rustig en zelfverzekerd. Zoek alles uit en schrijf daarna je eindreflectie.",
+     stappen:["Zoek op hoe je bij je stagebedrijf komt en hoe lang je erover doet.","Schrijf op hoe laat je begint, wie je begeleider is en wat je meeneemt.","Lees je intro-tekst uit level 1 nog eens en pas hem aan voor dit bedrijf.","Schrijf je eindreflectie."],
      items:[
-       {type:"tekst",label:"Mijn eindreflectie",vraag:"Kijk terug op de afgelopen 7 weken. Wat heb je geleerd? Wat vond je het meest waardevol? Wat vind je nog spannend aan de stage die gaat komen?",ph:"De afgelopen 7 weken heb ik geleerd dat...\nHet meest waardevolle was...\nIk kijk uit naar... maar ik ben ook een beetje nerveus over..."}
+       {type:"tekst",label:"Mijn eindreflectie",vraag:"Kijk terug op de afgelopen 7 weken. Wat heb je geleerd? Wat vond je het meest waardevol? Wat vind je nog spannend aan de stage die gaat komen?",ph:"De afgelopen 7 weken heb ik geleerd dat...\nHet meest waardevolle was...\nIk kijk uit naar... maar ik ben ook een beetje nerveus over..."},
+       {type:"checklist",label:"Mijn eerste werkdag",items:["Ik weet hoe ik bij het bedrijf kom en hoe lang ik onderweg ben","Ik weet hoe laat ik moet beginnen","Ik weet wie mijn begeleider is","Ik weet wat ik mee moet nemen","Mijn intro-tekst is aangepast voor dit bedrijf"]}
      ]
     }
   ],
@@ -723,6 +704,7 @@ const weken = [
   docentnoot:"Sluit de les feestelijk af. Benoem wat studenten goed hebben gedaan. Geef duidelijkheid over de solliciteerperiode: tot wanneer, wat als het niet lukt, wie ze kunnen bereiken. Succes!"
 }
 ];
+
 
 const cvVelden = [
   {id:"cv_naam",label:"Naam en contactgegevens",ph:"Voornaam Achternaam\nE-mailadres\nTelefoonnummer\nWoonplaats\nLinkedIn-URL"},
@@ -744,6 +726,22 @@ function ls(k){ try { return localStorage.getItem(k) || ''; } catch(e){ return '
 function lsZet(k,v){ try { localStorage.setItem(k,v); } catch(e){} }
 function lsJson(k,d){ try { var v=JSON.parse(localStorage.getItem(k)); return v==null?d:v; } catch(e){ return d; } }
 function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+/* Migratie dec 2026: rollenspellen -> praktijkopdrachten, telefoondeel eruit, brief van level 3 naar level 4.
+   Antwoorden die niet meer bij een opdracht horen worden bewaard onder 'oud_' (niet gewist). Draait één keer. */
+(function(){
+  try {
+    if(localStorage.getItem('sq_migratie_v2')) return;
+    function bewaarOud(k){ var v=localStorage.getItem(k); if(v!==null){ localStorage.setItem('oud_'+k, v); localStorage.removeItem(k); } }
+    var mail=localStorage.getItem('w3_s0_i0'), brief=localStorage.getItem('w2_s3_i0'), reactie=localStorage.getItem('w2_s2_i1');
+    ['w3_s0_i0','w3_s1_i0','w3_s2_i0','w2_s3_i0','w2_s2_i1','w1_s2_i0',
+     'quest_rol_w0_s3','quest_rol_w1_s2','quest_rol_w2_s2','quest_rol_w3_s2','quest_rol_w5_s3','quest_rol_w6_s2'].forEach(bewaarOud);
+    for(var i=0;i<12;i++){ bewaarOud('w2_s2_i0_'+i); bewaarOud('w6_s1_i0_'+i); }
+    if(brief) localStorage.setItem('w3_s0_i0', brief);
+    if(mail) localStorage.setItem('w3_s1_i0', mail);
+    if(reactie) localStorage.setItem('w3_s2_i1', reactie);
+    localStorage.setItem('sq_migratie_v2','1');
+  } catch(e){}
+})();
 var rustig = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 var EERSTE_KEER = lsJson('quest_speler', null) === null;
@@ -755,8 +753,8 @@ function bewaarG(){ lsZet('quest_games', JSON.stringify(G)); }
 function bewaarInst(){ lsZet('quest_instellingen', JSON.stringify(INST)); }
 
 var KLEUR = ['#2F80ED','#155FA8','#4A90E2','#0F4C8A','#2F80ED','#155FA8','#0B3D6E'];
-var LEVELNAAM = ['Wie ben ik?','Arbeidsmarkt','Jezelf presenteren','Contact leggen','Sollicitatie','Klaar voor de start','Eindlevel'];
-var LEVELICOON = ['🧭','🏢','📄','📞','🎯','🔐','🏁'];
+var LEVELNAAM = ['Wie ben ik?','Arbeidsmarkt','Jezelf presenteren','Solliciteren','Sollicitatiegesprek','Klaar voor de start','Eindlevel'];
+var LEVELICOON = ['🧭','🏢','📄','✉️','🎯','🔐','🏁'];
 var MIN_TEKST = 40, MIN_CV = 15;
 var XP_TEKST = 20, XP_CV = 10, XP_CHECK = 3, XP_ROL = 15;
 var LEVELS = [0,100,220,360,520,700,900,1120,1360,1620];
@@ -803,6 +801,7 @@ function tekstKlaar(k){ return ls(k).trim().length >= MIN_TEKST; }
 function cvKlaar(id){ return ls(id).trim().length >= MIN_CV; }
 function rolSleutel(w,s){ return 'quest_rol_w'+w+'_s'+s; }
 function rolKlaar(w,s){ return ls(rolSleutel(w,s)) === '1'; }
+function praktijkKnopTekst(klaar){ return klaar ? '✓ Opdracht afgerond (+'+XP_ROL+' XP)' : '🛠️ Ik heb deze opdracht afgerond (+'+XP_ROL+' XP)'; }
 function gameKlaar(id){ return !!(G[id] && G[id].klaar); }
 function gameXP(id){ var g=G[id]; if(!g || !g.klaar) return 0; return 40 + Math.round(40 * (g.max ? g.beste/g.max : 1)); }
 
@@ -810,7 +809,7 @@ function weekTaken(w){
   var t=[];
   weken[w].secties.forEach(function(s,si){
     if(s.type==='cv'){ cvVelden.forEach(function(v){ t.push({klaar:cvKlaar(v.id), xp:XP_CV}); }); return; }
-    if(s.rollen) t.push({klaar:rolKlaar(w,si), xp:XP_ROL});
+    if(s.type==='praktijk') t.push({klaar:rolKlaar(w,si), xp:XP_ROL});
     (s.items||[]).forEach(function(it,ii){ if(it.type==='tekst') t.push({klaar:tekstKlaar('w'+w+'_s'+si+'_i'+ii), xp:XP_TEKST}); });
   });
   GAMES_PER_WEEK[w].forEach(function(id){ t.push({klaar:gameKlaar(id), game:id}); });
@@ -838,15 +837,16 @@ var RUGZAK = [
   {w:0, naam:'Zelfreflectie', emoji:'🪞', keys:['w0_s1_i0','w0_s2_i0','w0_s2_i1']},
   {w:0, naam:'Intro-tekst eerste werkdag', emoji:'🎤', keys:['w0_s3_i0']},
   {w:1, naam:'Longlist stagebedrijven', emoji:'📋', keys:['w1_s1_i0']},
+  {w:1, naam:'Top 3 stagebedrijven', emoji:'🕵️', keys:['w1_s2_i0']},
   {w:2, naam:'Cv', emoji:'📄', keys:['cv_naam','cv_profiel','cv_opleiding','cv_vaardigheden'], min:MIN_CV},
-  {w:2, naam:'Sollicitatiebrief Paul ICT BV', emoji:'📨', keys:['w2_s3_i0']},
   {w:2, naam:'LinkedIn-samenvatting', emoji:'💼', keys:['w2_s1_i1']},
-  {w:3, naam:'Sollicitatiemail', emoji:'✉️', keys:['w3_s0_i0']},
-  {w:3, naam:'Belscript', emoji:'📞', keys:['w3_s1_i0']},
+  {w:3, naam:'Sollicitatiebrief Paul ICT BV', emoji:'📨', keys:['w3_s0_i0']},
+  {w:3, naam:'Sollicitatiemail Paul ICT BV', emoji:'✉️', keys:['w3_s1_i0']},
   {w:4, naam:'Antwoorden en eigen vragen', emoji:'💬', keys:['w4_s0_i0','w4_s0_i1']},
   {w:4, naam:'Feedbackverslag gesprek', emoji:'📝', keys:['w4_s1_i1']},
   {w:5, naam:'Vragen stageovereenkomst', emoji:'📑', keys:['w5_s0_i1']},
-  {w:5, naam:'Gespreksverslag stagecoördinator', emoji:'🤝', keys:['w5_s2_i1']},
+  {w:5, naam:'Gespreksverslag BPV-coördinator', emoji:'🤝', keys:['w5_s2_i1']},
+  {w:5, naam:'Sollicitatie echt stagebedrijf', emoji:'🎯', keys:['w5_s3_i0']},
   {w:6, naam:"Do's en don'ts", emoji:'✅', keys:['w6_s0_i0']},
   {w:6, naam:'Eindreflectie', emoji:'🌟', keys:['w6_s2_i0']}
 ];
@@ -857,19 +857,18 @@ function certificaatOpen(){ return rugzakVol() && gameKlaar('eindquiz'); }
 
 /* ---------- badges ---------- */
 function aantalTeksten(){ var n=0; weken.forEach(function(wk,w){ wk.secties.forEach(function(s,si){ (s.items||[]).forEach(function(it,ii){ if(it.type==='tekst' && tekstKlaar('w'+w+'_s'+si+'_i'+ii)) n++; }); }); }); return n; }
-function aantalRollen(){ var n=0; weken.forEach(function(wk,w){ wk.secties.forEach(function(s,si){ if(s.rollen && rolKlaar(w,si)) n++; }); }); return n; }
+function aantalRollen(){ var n=0; weken.forEach(function(wk,w){ wk.secties.forEach(function(s,si){ if(s.type==='praktijk' && rolKlaar(w,si)) n++; }); }); return n; }
 function beste(id){ return G[id] ? G[id].beste : -1; }
 var BADGES = [
   {id:'personage', naam:'Karakter gekozen', emoji:'🧬', tekst:'Je ontdekte wat voor ICT’er je bent.', ok:function(){ return gameKlaar('quiz'); }},
   {id:'match', naam:'Matchmaker', emoji:'💘', tekst:'Je swipete door alle stagebedrijven.', ok:function(){ return gameKlaar('swipe'); }},
   {id:'blik', naam:'Scherpe blik', emoji:'👁️', tekst:'Alle drie de cv’s goed beoordeeld.', ok:function(){ return beste('cvblik')===3; }},
   {id:'tom', naam:'Tom gered', emoji:'🛟', tekst:'Je vond de posts die Tom een stage kosten.', ok:function(){ return gameKlaar('tom'); }},
-  {id:'beller', naam:'Durfal aan de lijn', emoji:'📞', tekst:'Minstens 6 van de 8 punten in het belgesprek.', ok:function(){ return beste('bellen')>=6; }},
   {id:'jager', naam:'Foutenjager', emoji:'🔎', tekst:'Alle fouten in de sollicitatiemail gevonden.', ok:function(){ return gameKlaar('mail'); }},
   {id:'baas', naam:'Eindbaas verslagen', emoji:'🏆', tekst:'Aangenomen in het sollicitatiegesprek.', ok:function(){ return beste('baas')>=9; }},
   {id:'kraak', naam:'Onkraakbaar', emoji:'🛡️', tekst:'Je deelde geen wachtwoord, ook niet onder druk.', ok:function(){ return !!(G.dilemma && G.dilemma.extra && G.dilemma.extra.wachtwoord); }},
   {id:'pen', naam:'Pennenridder', emoji:'✍️', tekst:'10 opdrachten uitgeschreven.', ok:function(){ return aantalTeksten()>=10; }},
-  {id:'team', naam:'Teamspeler', emoji:'🤝', tekst:'5 rollenspellen gedaan in de klas.', ok:function(){ return aantalRollen()>=5; }},
+  {id:'team', naam:'Doener', emoji:'🛠️', tekst:'5 praktijkopdrachten afgerond.', ok:function(){ return aantalRollen()>=5; }},
   {id:'rugzak', naam:'Rugzak vol', emoji:'🎒', tekst:'Alle dossierproducten verzameld.', ok:rugzakVol},
   {id:'start', naam:'Klaar voor de start', emoji:'🚀', tekst:'Certificaat behaald.', ok:certificaatOpen}
 ];
@@ -950,10 +949,10 @@ function renderKaart(){
   h+='<details class="uitleg-spel"><summary>❓ Hoe werkt het?</summary><div class="regels">'+
     '<div><span>✍️</span><span><b>+'+XP_TEKST+' XP</b> per opdracht die je uitschrijft (minimaal '+MIN_TEKST+' tekens)</span></div>'+
     '<div><span>🎮</span><span><b>40–80 XP</b> per minigame, hoe beter je score hoe meer XP</span></div>'+
-    '<div><span>🎭</span><span><b>+'+XP_ROL+' XP</b> als je een rollenspel in de klas hebt gedaan</span></div>'+
+    '<div><span>🛠️</span><span><b>+'+XP_ROL+' XP</b> als je een praktijkopdracht hebt afgerond</span></div>'+
     '<div><span>☑️</span><span><b>+'+XP_CHECK+' XP</b> per vinkje in een checklist</span></div>'+
     '<div><span>⭐</span><span><b>Sterren</b>: maak alle missies van een level af voor 3 sterren</span></div>'+
-    '<div><span>🎒</span><span><b>Rugzak</b>: dit is je stage-dossier. Verzamel alle 14 producten</span></div>'+
+    '<div><span>🎒</span><span><b>Rugzak</b>: dit is je stage-dossier. Verzamel alle '+RUGZAK.length+' producten</span></div>'+
     '</div><p style="margin-top:8px;font-size:13px;color:var(--tekst-licht)">💾 Alles wordt automatisch bewaard in deze browser op jouw laptop. Er gaat niets naar internet en er is geen ranglijst.</p></details>';
   h+='<section class="wereld" style="height:'+H+'px" aria-label="Spelkaart met 7 levels"><svg class="pad" viewBox="0 0 100 '+H+'" preserveAspectRatio="none" aria-hidden="true"><path d="'+d+'" fill="none" stroke="#c9d3e2" stroke-width="10" stroke-linecap="round" vector-effect="non-scaling-stroke"/><path d="'+d+'" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="2 12" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>'+knopen+'</section>';
   h+='<div class="kaart-acties"><button class="knop" data-a="rugzak"><span>🎒</span>Rugzak</button><button class="knop" data-a="badges"><span>🏅</span>Badges</button><button class="knop" data-a="personage"><span>🧑‍💻</span>Personage</button><button class="knop" data-a="export"><span>📥</span>Alles exporteren</button></div><button class="opnieuw-link" data-a="opnieuw">↺ Opnieuw beginnen…</button>';
@@ -985,7 +984,7 @@ function itemsHtml(w, si, s){
 function missieStatus(w, si, s){
   var t=0, d=0;
   if(s.type==='cv'){ cvVelden.forEach(function(v){ t++; if(cvKlaar(v.id)) d++; }); }
-  else { if(s.rollen){ t++; if(rolKlaar(w,si)) d++; } (s.items||[]).forEach(function(it,ii){ if(it.type==='tekst'){ t++; if(tekstKlaar('w'+w+'_s'+si+'_i'+ii)) d++; } }); }
+  else { if(s.type==='praktijk'){ t++; if(rolKlaar(w,si)) d++; } (s.items||[]).forEach(function(it,ii){ if(it.type==='tekst'){ t++; if(tekstKlaar('w'+w+'_s'+si+'_i'+ii)) d++; } }); }
   if(!t) return '<span class="m-status">checklist</span>';
   return '<span class="m-status'+(d===t?' klaar':'')+'" id="mst_'+w+'_'+si+'">'+(d===t?'✓ klaar':d+'/'+t)+'</span>';
 }
@@ -1005,14 +1004,15 @@ function missieHtml(w, si, s){
     return '<details class="missie" open><summary><span class="m-icoon" style="background:#E3F0FF">📄</span><span class="m-titel">Missie: bouw je cv</span>'+missieStatus(w,si,s)+'<span class="m-pijl" aria-hidden="true">▾</span></summary><div class="m-body">'+inhoud+'</div></details>';
   }
   if(s.uitleg) inhoud+='<p class="m-uitleg">'+s.uitleg+'</p>';
-  if(s.rollen){
-    inhoud+='<div class="rollen">'+s.rollen.map(function(r){ return '<div class="rol"><b>🎭 '+r.naam+'</b><p>'+r.beschrijving+'</p></div>'; }).join('')+'</div>';
-    var gedaan=rolKlaar(w,si);
-    inhoud+='<button class="knop rol-knop'+(gedaan?' gedaan':'')+'" data-a="rol" data-w="'+w+'" data-s="'+si+'" aria-pressed="'+gedaan+'">'+(gedaan?'✓ Gedaan in de klas (+'+XP_ROL+' XP)':'🎭 Ik heb dit rollenspel gedaan (+'+XP_ROL+' XP)')+'</button><div style="height:12px"></div>';
-  }
+  var praktijk = s.type==='praktijk';
+  if(praktijk && s.stappen) inhoud+='<ol class="stappen">'+s.stappen.map(function(x){ return '<li>'+x+'</li>'; }).join('')+'</ol>';
   inhoud+=itemsHtml(w,si,s);
-  var titel=s.titel.replace(/^Simulatie: /,'');
-  return '<details class="missie" open><summary><span class="m-icoon" style="background:'+(s.bg||'#eee')+'">'+s.icoon+'</span><span class="m-titel">'+(s.rollen?'Rollenspel: ':'Missie: ')+titel+'</span>'+missieStatus(w,si,s)+'<span class="m-pijl" aria-hidden="true">▾</span></summary><div class="m-body">'+inhoud+'</div></details>';
+  if(praktijk){
+    var gedaan=rolKlaar(w,si);
+    inhoud+='<button class="knop rol-knop'+(gedaan?' gedaan':'')+'" data-a="rol" data-w="'+w+'" data-s="'+si+'" aria-pressed="'+gedaan+'">'+praktijkKnopTekst(gedaan)+'</button>';
+  }
+  var titel=s.titel;
+  return '<details class="missie" open><summary><span class="m-icoon" style="background:'+(s.bg||'#eee')+'">'+s.icoon+'</span><span class="m-titel">'+(praktijk?'Praktijk: ':'Missie: ')+titel+'</span>'+missieStatus(w,si,s)+'<span class="m-pijl" aria-hidden="true">▾</span></summary><div class="m-body">'+inhoud+'</div></details>';
 }
 function gameKaartHtml(id){
   var g=GAMES[id], r=G[id];
@@ -1033,9 +1033,9 @@ function renderLevel(w){
   h+='<section class="scene"><div class="scene-label"><span>🎬 Openingsscène · klassikaal</span><button class="knop klein" data-a="groot" data-w="'+w+'">⛶ Groot scherm</button></div><p class="scene-tekst">'+ls_.tekst+'</p><div class="scene-vraag">👉 '+ls_.vraag+'</div></section>';
   h+='<h2 class="blok-kop">🎮 Minigame'+(GAMES_PER_WEEK[w].length>1?'s':'')+'</h2><div class="games">'+GAMES_PER_WEEK[w].map(gameKaartHtml).join('')+'</div>';
   var missies='', rollen='';
-  wk.secties.forEach(function(s,si){ if(s.type==='simulatie') rollen+=missieHtml(w,si,s); else missies+=missieHtml(w,si,s); });
+  wk.secties.forEach(function(s,si){ if(s.type==='praktijk') rollen+=missieHtml(w,si,s); else missies+=missieHtml(w,si,s); });
   h+='<h2 class="blok-kop">🗺️ Missies <small>schrijf je antwoorden, ze worden vanzelf bewaard</small></h2>'+missies;
-  if(rollen) h+='<h2 class="blok-kop">🎭 Rollenspel in de klas <small>oefen samen, vink daarna af</small></h2>'+rollen;
+  if(rollen) h+='<h2 class="blok-kop">🛠️ Praktijkopdracht <small>volg de stappen, vink daarna af</small></h2>'+rollen;
   h+='<h2 class="blok-kop">🎒 Buit van dit level</h2><div class="buit" id="buit">'+buitHtml(w)+'</div><p class="dossier-tekst"><b>Dossierproduct:</b> '+wk.dossier+'</p>';
   if(w===6) h+='<h2 class="blok-kop">🏆 Certificaat</h2><div id="cert-blok">'+certBlokHtml()+'</div>';
   h+='<details class="docent"><summary>🏫 Notitie voor de docent</summary><p>'+wk.docentnoot+'</p></details>';
@@ -1122,14 +1122,14 @@ function editorHtml(){
 function questSleutels(alles){
   var k=[], cv=cvVelden.map(function(v){ return v.id; });
   try { for(var i=0;i<localStorage.length;i++){ var s=localStorage.key(i);
-    if(/^quest_/.test(s) || (alles && (/^w\d+_s\d+_i\d+(_\d+)?$/.test(s) || cv.indexOf(s)!==-1))) k.push(s); } } catch(e){}
+    if(/^quest_/.test(s) || (alles && (/^w\d+_s\d+_i\d+(_\d+)?$/.test(s) || /^oud_/.test(s) || cv.indexOf(s)!==-1))) k.push(s); } } catch(e){}
   return k;
 }
 function toonOpnieuw(){
   stopTimer(); A=null;
   openArena('↺ Opnieuw beginnen',
     '<p style="margin-bottom:12px;color:var(--tekst-mid)">Kies wat je wilt wissen. Dit geldt alleen voor deze quest in deze browser. Je gegevens bij andere tools (zoals Praktijk Dagtaken) blijven staan.</p>'+
-    '<div class="reset-keuze"><h3>🎮 Alleen de game opnieuw</h3><p>Wist je personage, je naam, scores van de minigames, badges en afgevinkte rollenspellen. <b>Je antwoorden, checklists en cv blijven staan</b> en tellen meteen weer mee voor je XP.</p><div class="acties"><button class="knop" data-a="wis" data-soort="game">Alleen de game wissen…</button></div></div>'+
+    '<div class="reset-keuze"><h3>🎮 Alleen de game opnieuw</h3><p>Wist je personage, je naam, scores van de minigames, badges en afgevinkte praktijkopdrachten. <b>Je antwoorden, checklists en cv blijven staan</b> en tellen meteen weer mee voor je XP.</p><div class="acties"><button class="knop" data-a="wis" data-soort="game">Alleen de game wissen…</button></div></div>'+
     '<div class="reset-keuze" style="border-color:#efc2bd"><h3>🧹 Alles wissen</h3><p>Wist ook <b>al je antwoorden, checklists en je cv</b>. Je begint helemaal opnieuw, als nieuwe speler. Tip: exporteer eerst je stage-dossier, dan heb je een kopie.</p><div class="acties"><button class="knop" data-a="export">📥 Eerst exporteren</button><button class="knop gevaar" data-a="wis" data-soort="alles">Alles wissen…</button></div></div>'+
     '<div class="acties"><button class="knop" data-a="sluit">Annuleren</button></div>');
 }
@@ -1236,7 +1236,7 @@ document.addEventListener('click', function(e){
   }
   if(a==='rol'){
     var key=rolSleutel(+b.dataset.w,+b.dataset.s), nu=ls(key)!=='1'; lsZet(key, nu?'1':'0');
-    b.classList.toggle('gedaan',nu); b.setAttribute('aria-pressed',nu); b.textContent=nu?'✓ Gedaan in de klas (+'+XP_ROL+' XP)':'🎭 Ik heb dit rollenspel gedaan (+'+XP_ROL+' XP)';
+    b.classList.toggle('gedaan',nu); b.setAttribute('aria-pressed',nu); b.textContent=praktijkKnopTekst(nu);
     updateLevelLive(); checkVoortgang(); return;
   }
   if(a==='av'){
@@ -1250,8 +1250,8 @@ document.addEventListener('click', function(e){
 /* ===================================================================
    Minigames
    =================================================================== */
-var GAMES_PER_WEEK = [['quiz'],['swipe'],['cvblik','tom'],['bellen','mail'],['baas'],['dilemma'],['eindquiz']];
-function spelerNaam(){ return '[jouw naam]'; }  /* in rollenspellen noem je je echte naam hardop; de game-naam hoort daar niet */
+var GAMES_PER_WEEK = [['quiz'],['swipe'],['cvblik','tom'],['mail'],['baas'],['dilemma'],['eindquiz']];
+function spelerNaam(){ return '[jouw naam]'; }  /* in brieven en gesprekken gebruik je je echte naam; de game-naam hoort daar niet */
 function vul(t){ return t.replace(/\{naam\}/g, esc(spelerNaam())); }
 
 function startGame(id){ stopTimer(); A={id:id, fase:'start'}; tekenGame(); }
@@ -1477,47 +1477,6 @@ GAMES.tom = {
   }
 };
 
-/* ---------- 5. Het belgesprek ---------- */
-GAMES.bellen = {
-  titel:'Het belgesprek', emoji:'📞', kort:'Jij belt ICT Solutions over een stageplek. Kies steeds wat je zegt. Maak jij een goede indruk?',
-  uitleg:'Weet je nog, Yusuf die niets zei toen de telefoon werd opgenomen? Nu ben jij aan de beurt. Je belt ICT Solutions over een stageplek. Kies steeds wat je zegt en kijk hoe de receptie reageert.',
-  stappen:[
-    {zegt:'Met ICT Solutions, goedemiddag.', o:[
-      {t:'Ehh… hallo? Ik bel voor een… stage ofzo?', p:0, r:'Eh… met wie spreek ik?', fb:'Zeg altijd eerst wie je bent, waar je vandaan belt en waarom je belt.'},
-      {t:'Goedemiddag, u spreekt met {naam}. Ik ben student Medewerker ICT bij Ter AA in Helmond. Ik bel over een stageplaats.', p:2, r:'Goedemiddag {naam}, leuk dat je belt!', fb:'Perfect! Naam, school en reden in één keer. Zo weet de receptie meteen waar het over gaat.'},
-      {t:'Yo, is de baas d’r?', p:0, r:'Pardon? Met wie spreek ik?', fb:'Veel te informeel. Bij een bedrijf zeg je “u” en stel je jezelf eerst voor.'}]},
-    {zegt:'Voor stages moet je bij Mark van de IT-afdeling zijn. Maar die is er vandaag niet.', o:[
-      {t:'Kunt u niet gewoon zeggen of er plek is?', p:1, r:'Dat weet ik helaas niet, dat beslist Mark.', fb:'Begrijpelijk, maar de receptie weet dit vaak niet. Vraag liever naar de juiste persoon.'},
-      {t:'Oké, doei.', p:0, r:'Eh… oké, dag.', fb:'Zo laat je je kans liggen. Vraag wanneer je Mark kunt bereiken.'},
-      {t:'Wanneer kan ik Mark het beste bereiken? En mag ik zijn e-mailadres?', p:2, r:'Morgen na tien uur is hij er. Ik geef je zijn e-mailadres.', fb:'Sterk! Je zorgt dat je een volgende stap hebt.'}]},
-    {zegt:'Heb je pen en papier bij de hand?', o:[
-      {t:'Ja, momentje… Ik heb het genoteerd. Zal ik het even herhalen?', p:2, r:'Ja graag, dan weet je zeker dat het klopt.', fb:'Heel goed: herhalen voorkomt fouten in het mailadres.'},
-      {t:'Kunt u het naar mij appen?', p:1, r:'Dat doen we liever niet. Ik spel het wel even.', fb:'Netjes gevraagd, maar zorg dat je zelf iets klaar hebt liggen om te noteren.'},
-      {t:'Nee, ik onthoud het wel.', p:0, r:'Eh… oké. Het is m.devries@ictsolutions.nl.', fb:'Riskant! Leg altijd pen en papier (of je laptop) klaar voordat je belt.'}]},
-    {zegt:'Kan ik verder nog iets voor je doen?', o:[
-      {t:'Nee, doei!', p:1, r:'Dag!', fb:'Vriendelijk, maar wat te informeel. Bedank en sluit netjes af.'},
-      {t:'Nee hoor, dank u wel voor uw hulp! Mag ik nog uw naam noteren?', p:2, r:'Ik ben Sandra. Succes met je stage, {naam}!', fb:'Top afsluiting. Met de naam van de receptie kun je later zeggen: “Ik heb gisteren Sandra gesproken.”'},
-      {t:'*hangt meteen op*', p:0, r:'…', fb:'Ophangen zonder te bedanken laat een slechte indruk achter.'}]}
-  ],
-  begin:function(){ A.i=0; A.punten=0; A.log=[{wie:'ander', t:this.stappen[0].zegt}]; A.sub='kies'; A.fb=null; },
-  render:function(){
-    var g=this;
-    if(A.fase==='start') return startscherm(g);
-    if(A.fase==='uitslag') return resultaatHtml(A.score>=7?'Topgesprek!':A.score>=5?'Goed gesprek!':'Nog even oefenen', 'Je haalde '+A.score+' van de 8 punten. Gebruik de beste zinnen in je eigen belscript hieronder.');
-    var h='<div class="toestel"><div class="scherm"><div class="scherm-kop"><span class="av-rond">'+avatarSvg(AV_RECEPTIE)+'</span><span><b>ICT Solutions · receptie</b>📞 In gesprek</span></div><div class="chat" id="chat" aria-live="polite">'+
-      A.log.map(function(m){ return '<div class="bel-ballon '+m.wie+'">'+vul(m.t)+'</div>'; }).join('')+'</div></div></div>';
-    h+='<div class="indruk"><span>Indruk</span>'+balk(A.punten/8)+'<span>'+A.punten+'/8</span></div>';
-    if(A.sub==='kies') h+='<div class="vraag-kop" style="font-size:17px">Wat zeg je?</div><div class="opties">'+g.stappen[A.i].o.map(function(o,j){ return '<button class="optie" data-g="kies" data-i="'+j+'"'+(j===0?' data-focus':'')+'>'+vul(o.t)+'</button>'; }).join('')+'</div>';
-    else h+='<div class="fb '+(A.fb.p===2?'goed':A.fb.p===1?'half':'fout')+'" role="status"><b>'+(A.fb.p===2?'✓ Sterk!':A.fb.p===1?'~ Kan beter':'✗ Oei')+'</b>'+vul(A.fb.fb)+'</div><div class="acties"><button class="knop primair" data-g="verder" data-focus>'+(A.i<g.stappen.length-1?'Verder →':'Gesprek afronden')+'</button></div>';
-    return h;
-  },
-  na:function(){ var c=document.getElementById('chat'); if(c) c.scrollTop=c.scrollHeight; },
-  act:function(a, el){
-    if(a==='kies'){ var o=this.stappen[A.i].o[+el.dataset.i]; A.log.push({wie:'jij',t:o.t}); A.log.push({wie:'ander',t:o.r}); A.punten+=o.p; A.fb=o; A.sub='fb'; tekenGame(); return; }
-    if(a==='verder'){ A.i++; if(A.i>=this.stappen.length){ finishGame(A.punten,8); } else { A.log.push({wie:'ander',t:this.stappen[A.i].zegt}); A.sub='kies'; } tekenGame(); }
-  }
-};
-
 /* ---------- 6. Fouten in de sollicitatiemail ---------- */
 GAMES.mail = {
   titel:'Foutenjacht: de sollicitatiemail', emoji:'🔎', kort:'Sam stuurde deze mail naar een stagebedrijf. Er zitten zes fouten in. Vind jij ze allemaal?',
@@ -1569,7 +1528,7 @@ GAMES.baas = {
       {t:'Ik had geen andere plek gevonden.', p:0, fb:'Dat klinkt alsof je geen zin hebt. Zoek uit wat het bedrijf doet.'},
       {t:'Jullie helpen veel verschillende klanten. Daar leer ik veel van, en ik werk graag met mensen.', p:2, fb:'Top: je laat zien dat je je hebt verdiept in het bedrijf.'}]},
     {v:'Wat is jouw grootste zwakte?', o:[
-      {t:'Ik vind bellen met onbekenden spannend. Daarom oefen ik met een belscript, en het gaat steeds beter.', p:2, fb:'Perfect: een echte zwakte én wat je eraan doet.'},
+      {t:'Ik vind presenteren voor een groep spannend. Daarom bereid ik me goed voor en oefen ik vooraf, en het gaat steeds beter.', p:2, fb:'Perfect: een echte zwakte én wat je eraan doet.'},
       {t:'Ik heb eigenlijk geen zwaktes. Ik ben gewoon overal goed in.', p:0, fb:'Net als Fatima… Dit klinkt arrogant en niet eerlijk.'},
       {t:'Ik ben soms te perfectionistisch.', p:1, fb:'Dit hoort Robin elke dag. Maak het concreet en vertel wat je eraan doet.'}]},
     {v:'Je krijgt een probleem dat je niet kunt oplossen. Wat doe je?', o:[
@@ -1661,7 +1620,7 @@ GAMES.eindquiz = {
     {v:'Hoe lang kijkt een werkgever gemiddeld naar een cv bij de eerste selectie?', o:['5 minuten','30 seconden','Een uur'], j:1, u:'Ongeveer 30 seconden. Daarom moet het belangrijkste meteen opvallen.'},
     {v:'Waar vind je erkende leerbedrijven?', o:['Op s-bb.nl','Op Marktplaats','Op Instagram'], j:0, u:'Erkende leerbedrijven staan bij SBB: s-bb.nl.'},
     {v:'Wat zet je in het onderwerp van een sollicitatiemail?', o:['stage','Niets, dat is niet nodig','Stage-aanvraag Medewerker ICT – jouw naam'], j:2, u:'Een duidelijk onderwerp zorgt dat je mail gelezen wordt.'},
-    {v:'De receptie zegt: “De verantwoordelijke is er vandaag niet.” Wat doe je?', o:['Vragen wanneer je terug kunt bellen en naar een mailadres','Ophangen en een ander bedrijf bellen','Vragen of de receptie het dan maar beslist'], j:0, u:'Zo heb je altijd een volgende stap.'},
+    {v:'Je mailt je cv en brief naar een bedrijf. Hoe stuur je de bestanden mee?', o:['Als Word-bestand “document1.docx”','Als PDF met een duidelijke naam, zoals “CV Sanne de Vries.pdf”','Als screenshot van je scherm'], j:1, u:'Een PDF ziet er bij iedereen hetzelfde uit, en met een duidelijke naam weet de werkgever meteen van wie hij is.'},
     {v:'Welk antwoord op “Wat is je grootste zwakte?” is het sterkst?', o:['“Ik heb geen zwaktes.”','Een echte zwakte, plus wat je eraan doet','“Weet ik niet.”'], j:1, u:'Eerlijk zijn én laten zien dat je eraan werkt: dat waardeert een werkgever.'},
     {v:'Waar staan je stage-uren en de naam van je begeleider?', o:['In je cv','In je stageovereenkomst','Op je LinkedIn'], j:1, u:'De stageovereenkomst regelt de afspraken tussen jou, school en het bedrijf.'}
   ],
