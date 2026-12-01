@@ -561,7 +561,7 @@ const weken = [
 },
 {
   titel:"Week 3 — Jezelf presenteren als ICT'er",
-  intro:"Een werkgever googelt jou voordat hij je uitnodigt voor een gesprek. Wat ziet hij? In deze les maak je een compleet cv, controleer je je online aanwezigheid en maak je een LinkedIn-profiel aan. Daarna solliciteer je echt: je stuurt je cv en een sollicitatiebrief naar Paul ICT BV en voert het sollicitatiegesprek met je docent.",
+  intro:"Een werkgever googelt jou voordat hij je uitnodigt voor een gesprek. Wat ziet hij? In deze les maak je een compleet cv, controleer je je online aanwezigheid en maak je een LinkedIn-profiel aan. Daarna solliciteer je echt: je stuurt je cv en een sollicitatiebrief naar Paul ICT BV. Het sollicitatiegesprek met Paul ICT BV volgt in level 5.",
   tags:["theorie","simulatie","product"],
   secties:[
     {type:"cv"},
@@ -574,14 +574,14 @@ const weken = [
      ]
     },
     {type:"simulatie",titel:"Simulatie: solliciteren bij Paul ICT BV",icoon:"🏢",bg:"#FAEEDA",
-     uitleg:"<b>De casus:</b> je docent werkt in dit rollenspel bij het ICT-bedrijf <b>Paul ICT BV</b>. Paul ICT BV zoekt een stagiair Medewerker ICT. Jij solliciteert: je stuurt je <b>cv en sollicitatiebrief</b> naar je docent en daarna voeren jullie samen het <b>sollicitatiegesprek</b>.",
+     uitleg:"<b>De casus:</b> je docent werkt in dit rollenspel bij het ICT-bedrijf <b>Paul ICT BV</b>. Paul ICT BV zoekt een stagiair Medewerker ICT. Jij solliciteert: je stuurt je <b>cv en sollicitatiebrief</b> naar je docent. In level 5 voer je het sollicitatiegesprek met Paul ICT BV.",
      rollen:[
-       {naam:"Student (sollicitant)",beschrijving:"1. Maak je cv af en sla het op als PDF.<br>2. Schrijf je sollicitatiebrief aan Paul ICT BV (missie hierboven) en sla die ook op als PDF.<br>3. Mail beide bestanden naar je docent, met een nette e-mail erbij.<br>4. Voer het sollicitatiegesprek: professionele houding, oogcontact en stel zelf ook vragen."},
-       {naam:"Docent (Paul ICT BV)",beschrijving:"Leest het cv en de brief zoals een echte werkgever: zou ik deze student uitnodigen? Voert het sollicitatiegesprek namens Paul ICT BV en geeft daarna feedback op cv, brief en gesprek."}
+       {naam:"Student (sollicitant)",beschrijving:"1. Maak je cv af en sla het op als PDF.<br>2. Schrijf je sollicitatiebrief aan Paul ICT BV (missie hierboven) en sla die ook op als PDF.<br>3. Mail beide bestanden naar je docent, met een nette e-mail erbij."},
+       {naam:"Docent (Paul ICT BV)",beschrijving:"Leest het cv en de brief zoals een echte werkgever: zou ik deze student uitnodigen? Reageert namens Paul ICT BV en nodigt de student uit voor het sollicitatiegesprek in level 5."}
      ],
      items:[
-       {type:"checklist",label:"Mijn sollicitatie bij Paul ICT BV",items:["Mijn cv is af en opgeslagen als PDF","Mijn sollicitatiebrief is af en opgeslagen als PDF","Ik heb cv en brief gemaild naar mijn docent (Paul ICT BV)","Mijn e-mail heeft een duidelijk onderwerp, een aanhef en een afsluiting","Ik heb het sollicitatiegesprek gevoerd met mijn docent"]},
-       {type:"tekst",label:"Feedback van Paul ICT BV (je docent)",vraag:"Schrijf op welke feedback je van je docent hebt gekregen op je cv, je brief en het gesprek. Wat ga je aanpassen?",ph:"Over mijn cv hoorde ik... Over mijn brief... In het gesprek ging goed... Ik ga verbeteren..."}
+       {type:"checklist",label:"Mijn sollicitatie bij Paul ICT BV",items:["Mijn cv is af en opgeslagen als PDF","Mijn sollicitatiebrief is af en opgeslagen als PDF","Ik heb cv en brief gemaild naar mijn docent (Paul ICT BV)","Mijn e-mail heeft een duidelijk onderwerp, een aanhef en een afsluiting"]},
+       {type:"tekst",label:"Reactie van Paul ICT BV op je cv en brief",vraag:"Schrijf op welke reactie je van Paul ICT BV (je docent) hebt gekregen op je cv en je brief. Wat ga je aanpassen?",ph:"Over mijn cv hoorde ik... Over mijn brief hoorde ik... Ik ga aanpassen..."}
      ]
     },
     {type:"theorie",titel:"Sollicitatiebrief aan Paul ICT BV",icoon:"📨",bg:"#E1F5EE",
@@ -592,7 +592,7 @@ const weken = [
     }
   ],
   dossier:"Compleet cv + sollicitatiebrief aan Paul ICT BV + LinkedIn-profiel aangemaakt",
-  docentnoot:"Laat studenten hun cv definitief maken in Word of een cv-tool (Canva, CVmaker.nl). Wijs op het gevaar van te opvallend design — een simpel, leesbaar cv wordt beter gelezen door ATS-systemen. Het cv-blok geeft alle basisinformatie; daarna kunnen ze dit in een AI-tool plakken voor nette opmaak. Rollenspel: jij bent werkgever bij Paul ICT BV. Studenten mailen jou hun cv en sollicitatiebrief (PDF); lees ze als echte werkgever en voer met elke student een kort sollicitatiegesprek (± 10 min). Geef daarna feedback op cv, brief en gesprek. Spreek vooraf af naar welk e-mailadres ze sturen."
+  docentnoot:"Laat studenten hun cv definitief maken in Word of een cv-tool (Canva, CVmaker.nl). Wijs op het gevaar van te opvallend design — een simpel, leesbaar cv wordt beter gelezen door ATS-systemen. Het cv-blok geeft alle basisinformatie; daarna kunnen ze dit in een AI-tool plakken voor nette opmaak. Rollenspel: jij bent werkgever bij Paul ICT BV. Studenten mailen jou hun cv en sollicitatiebrief (PDF); lees ze als echte werkgever, geef een korte reactie en nodig ze uit voor het sollicitatiegesprek in les 5. Spreek vooraf af naar welk e-mailadres ze sturen."
 },
 {
   titel:"Week 4 — Professioneel contact leggen",
@@ -625,31 +625,30 @@ const weken = [
 },
 {
   titel:"Week 5 — Het sollicitatiegesprek",
-  intro:"Je bent uitgenodigd voor een gesprek — gefeliciteerd! Nu moet je je goed voorbereiden. In deze les leer je wat een ICT-bedrijf wil weten, hoe je lastige vragen aanpakt en oefen je het hele gesprek in drietallen.",
+  intro:"Paul ICT BV heeft je cv en brief gelezen en nodigt je uit voor een gesprek — gefeliciteerd! Nu moet je je goed voorbereiden. In deze les leer je wat een ICT-bedrijf wil weten en hoe je lastige vragen aanpakt. Daarna voer je het sollicitatiegesprek met Paul ICT BV: je docent is de werkgever.",
   tags:["theorie","simulatie","product"],
   secties:[
     {type:"theorie",titel:"Wat wil een ICT-bedrijf weten?",icoon:"❓",bg:"#E1F5EE",
-     uitleg:"Een werkgever wil weten of jij bij het bedrijf past, of je gemotiveerd bent en of je betrouwbaar bent. Ze stellen vaak dezelfde vragen — die kun je voorbereiden.",
+     uitleg:"Een werkgever wil weten of jij bij het bedrijf past, of je gemotiveerd bent en of je betrouwbaar bent. Ze stellen vaak dezelfde vragen — die kun je voorbereiden. Bereid je antwoorden voor op je gesprek bij <b>Paul ICT BV</b>: kijk nog eens naar je cv en je brief uit level 3.",
      items:[
        {type:"tekst",label:"Mijn voorbereide antwoorden",vraag:"Bereid antwoorden voor op deze vragen:\n1. 'Vertel eens iets over jezelf?'\n2. 'Waarom wil je stage lopen bij ons bedrijf?'\n3. 'Wat zijn jouw zwakke punten?'\n4. 'Waar zie jij jezelf over 5 jaar?'\n5. 'Heb jij nog vragen voor ons?'",ph:"1. Ik ben [naam], ik doe Medewerker ICT op Ter AA Helmond...\n2. Ik heb gekozen voor uw bedrijf omdat...\n3. Ik ben soms perfectionistisch, maar ik leer om...\n4. Over 5 jaar wil ik...\n5. Ja, ik heb een vraag over..."},
        {type:"tekst",label:"Mijn vragen voor het bedrijf",vraag:"Bedenk minimaal 3 goede vragen die jij stelt aan het bedrijf. Dit laat zien dat je geïnteresseerd bent en nagedacht hebt.",ph:"1. Wat zijn de meest voorkomende werkzaamheden voor een stagiair?\n2. Hoe wordt de begeleiding geregeld?\n3. ..."}
      ]
     },
-    {type:"simulatie",titel:"Simulatie: volledig sollicitatiegesprek",icoon:"👥",bg:"#FAEEDA",
-     uitleg:"Oefen het hele gesprek in drietallen. Iedereen speelt minstens één keer de rol van kandidaat. De observator vult het feedbackformulier in.",
+    {type:"simulatie",titel:"Simulatie: sollicitatiegesprek bij Paul ICT BV",icoon:"🏢",bg:"#FAEEDA",
+     uitleg:"<b>De casus:</b> je hebt in level 3 je cv en sollicitatiebrief naar <b>Paul ICT BV</b> gestuurd. Nu ben je uitgenodigd. Je docent werkt in dit rollenspel bij Paul ICT BV en voert het sollicitatiegesprek met jou. Na het gesprek loop je samen het feedbackformulier door.",
      rollen:[
-       {naam:"Kandidaat (jij)",beschrijving:"Doe alsof dit je echte gesprek is. Professionele houding, oogcontact, wacht op vragen."},
-       {naam:"Interviewer",beschrijving:"Stel vragen uit de lijst + één verrassende vraag. Wees vriendelijk maar kritisch."},
-       {naam:"Observator",beschrijving:"Vul het feedbackformulier in tijdens het gesprek en geef dit daarna terug aan de kandidaat."}
+       {naam:"Student (kandidaat)",beschrijving:"Doe alsof dit je echte gesprek is. Neem je cv, brief en voorbereide antwoorden mee. Professionele houding, oogcontact, laat de interviewer uitpraten en stel zelf ook vragen."},
+       {naam:"Docent (Paul ICT BV)",beschrijving:"Voert het gesprek namens Paul ICT BV. Stelt vragen over het cv en de brief, vragen uit de lijst en één verrassende vraag. Vriendelijk maar kritisch. Geeft daarna feedback met het formulier hieronder."}
      ],
      items:[
-       {type:"checklist",label:"Feedbackformulier sollicitatiegesprek",items:["Houding en presentatie: zat de kandidaat rechtop en zag hij/zij er verzorgd uit?","Introductie: was de voorstelronde duidelijk en zelfverzekerd?","Motivatie: kon de kandidaat goed uitleggen waarom dit bedrijf?","Technische kennis: liet de kandidaat ICT-kennis zien?","Omgaan met lastige vragen: bleef de kandidaat kalm?","Eigen vragen: stelde de kandidaat goede vragen aan het bedrijf?","Afsluiting: sloot de kandidaat het gesprek netjes af?"]},
+       {type:"checklist",label:"Feedback van Paul ICT BV op je gesprek",items:["Houding en presentatie: zat de kandidaat rechtop en zag hij/zij er verzorgd uit?","Introductie: was de voorstelronde duidelijk en zelfverzekerd?","Motivatie: kon de kandidaat goed uitleggen waarom dit bedrijf?","Technische kennis: liet de kandidaat ICT-kennis zien?","Omgaan met lastige vragen: bleef de kandidaat kalm?","Eigen vragen: stelde de kandidaat goede vragen aan het bedrijf?","Afsluiting: sloot de kandidaat het gesprek netjes af?"]},
        {type:"tekst",label:"Mijn reflectie na het gesprek",vraag:"Wat ging goed in jouw sollicitatiegesprek? Wat wil je verbeteren voor het echte gesprek?",ph:"Ik was trots op... Ik wil nog werken aan..."}
      ]
     }
   ],
   dossier:"Voorbereide antwoorden + vragenlijst voor het bedrijf + feedbackverslag",
-  docentnoot:"Doe zelf de rol van interviewer bij één of twee groepjes met stevigere vragen — een onbekende volwassene voelt realistischer. Overweeg een gast uit het bedrijfsleven uit te nodigen voor de simulatieronde."
+  docentnoot:"Rollenspel: jij bent werkgever bij Paul ICT BV en voert met elke student het sollicitatiegesprek (± 10 min), op basis van het cv en de brief die ze in les 3 hebben gestuurd. Loop na afloop samen het feedbackformulier door. Laat de andere studenten in de tussentijd hun antwoorden voorbereiden of de minigame spelen."
 },
 {
   titel:"Week 6 — Klaar voor de start",
